@@ -1,0 +1,16 @@
+{
+  "name": "vitamin-bot",
+  "version": "1.0.0",
+  "description": "Discord bot vitamin",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "express": "^4.18.2",
+    "node-cron": "^3.0.2"
+  }
+}
